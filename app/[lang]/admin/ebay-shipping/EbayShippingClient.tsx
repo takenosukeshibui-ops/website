@@ -19,7 +19,6 @@ interface EbayShippingClientProps {
   lang: string
 }
 
-
 const STORAGE_KEY_WEIGHT = 'admin_ebay_shipping_weight_kg'
 const STORAGE_KEY_FEE_RATE = 'admin_ebay_shipping_fee_rate_pct'
 
